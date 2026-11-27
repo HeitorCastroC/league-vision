@@ -1,0 +1,23 @@
+dataset:
+  # Esta versao trabalha diretamente com CSV local e nao requer pyarrow/datasets.
+  local_csv: data/raw/league_dataframe.csv
+  processed_csv: data/processed/team_match_vision.csv
+  csv_separator: null
+  csv_encoding: null
+
+analysis:
+  random_seed: 42
+  sample_matches: 2000
+  alpha: 0.05
+  min_duration_minutes: 15
+  bootstrap_iterations: 5000
+
+columns:
+  match_id: null
+  start_timestamp: gameStartTimestamp
+  player_id: puuid
+  win: win
+  vision_score: visionScore
+  duration: null
+  elo: elo
+  reference_sample: is_in_reference_sample
