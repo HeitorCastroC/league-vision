@@ -1,0 +1,20 @@
+{
+  "resolved_columns": {
+    "match_id": null,
+    "start_timestamp": "gameStartTimestamp",
+    "player_id": "puuid",
+    "win": "win",
+    "vision_score": "visionScore",
+    "duration": "gameDuration",
+    "elo": "elo"
+  },
+  "match_identifier_strategy": "matchId quando disponivel; caso contrario gameStartTimestamp",
+  "team_strategy": "win=true versus win=false",
+  "initial_rows": 2997254,
+  "rows_after_type_cleaning": 2997254,
+  "rows_after_deduplication": 2888361,
+  "candidate_matches": 288849,
+  "valid_matches_exactly_10_players_5v5": 288575,
+  "discarded_matches": 274,
+  "sampled_matches": 2000
+}

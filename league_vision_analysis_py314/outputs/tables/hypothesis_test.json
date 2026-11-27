@@ -1,0 +1,26 @@
+{
+  "alpha": 0.05,
+  "hypotheses": {
+    "H0": "mu_D <= 0",
+    "H1": "mu_D > 0"
+  },
+  "paired_t_test": {
+    "t": 23.43951888770144,
+    "df": 1999,
+    "p_one_sided": 7.566463426864236e-108,
+    "mean_difference": 0.4784892502114491,
+    "ci95_two_sided": [
+      0.4384547308561522,
+      0.518523769566746
+    ],
+    "lower_bound_95_one_sided": 0.4448959973591455,
+    "cohens_dz": 0.5241235759279068,
+    "decision": "rejeitar H0"
+  },
+  "wilcoxon_sensitivity": {
+    "statistic": 1516268.0,
+    "p_one_sided": 3.316747173429438e-99
+  },
+  "bootstrap_mean_ci95": "[0.43832424 0.51615616]",
+  "proportion_winner_higher_vision": 0.6945
+}
